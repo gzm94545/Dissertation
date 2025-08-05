@@ -1,0 +1,39 @@
+# Core Data Analysis
+pandas>=1.5.0
+numpy>=1.21.0
+scipy>=1.9.0
+
+# Econometric Analysis
+statsmodels>=0.13.0
+arch>=5.3.0  # For GARCH models
+pmdarima>=2.0.0  # For ARIMA models
+
+# Machine Learning
+tensorflow>=2.10.0
+keras>=2.10.0
+scikit-learn>=1.1.0
+torch>=1.12.0
+
+# Financial Data
+yfinance>=0.1.87
+pandas-datareader>=0.10.0
+quandl>=3.7.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+plotly>=5.10.0
+
+# Statistical Testing
+pingouin>=0.5.0
+
+# Time Series Analysis
+tsfresh>=0.19.0
+
+# Data Processing
+openpyxl>=3.0.10
+xlrd>=2.0.1
+
+# Utilities
+tqdm>=4.64.0
+joblib>=1.1.0
